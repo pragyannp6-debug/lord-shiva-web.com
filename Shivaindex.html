@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Maha Shivaratri</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="lordstyle.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<script>
+    window.addEventListener('scroll', function () {
+        const reveals = document.querySelectorAll('.reveal');
+        reveals.forEach(reveal => {
+            const windowHeight = window.innerHeight;
+            const revealTop = reveal.getBoundingClientRect().top;
+            if (revealTop < windowHeight - 100) {
+                reveal.classList.add('active');
+            }
+        });
+    });
+</script>
+
+<body>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>ॐ नमः शिवाय</h1>
+            <p>Maha Shivaratri – The Night of Divine Consciousness</p>
+        </div>
+        <div class="scroll-down">&#8595;</div>
+    </header>
+
+    <!-- IMPORTANCE -->
+    <section class="section glass reveal">
+        <h2>Importance</h2>
+        <p>
+            Maha Shivaratri is one of the most sacred festivals dedicated to Lord Shiva.
+            It symbolizes overcoming darkness and ignorance in life and awakening inner consciousness.
+        </p>
+    </section>
+
+    <!-- WHY WE CELEBRATE -->
+    <section class="section glass reveal">
+        <h2>Why We Celebrate</h2>
+        <p>
+            Devotees celebrate this night to honor Shiva’s cosmic dance (Tandava)
+            and his divine marriage with Goddess Parvati. It represents spiritual growth,
+            devotion, and self-discipline.
+        </p>
+    </section>
+
+    <!-- RITUALS -->
+    <section class="section glass reveal">
+        <h2>Rituals</h2>
+        <ul>
+            <li>Night-long vigil and chanting “Om Namah Shivaya”</li>
+            <li>Fasting and meditation</li>
+            <li>Offering milk, honey, and bilva leaves to Shiva Lingam</li>
+            <li>Temple visits and Rudrabhishek ceremonies</li>
+        </ul>
+    </section>
+
+    <!-- HISTORY (Dynamic from JSON) -->
+    <section class="section reveal">
+        <h2>Lord Shiva History</h2>
+        <div id="historyGrid" class="history-grid"></div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section reveal">
+        <h2>Gallery</h2>
+        <div class="gallery">
+            <img src="https://images.unsplash.com/photo-1635392479140-5b80a7620390?auto=format&fit=crop&w=600"
+                alt="Shiva 1">
+            <img src="https://images.unsplash.com/photo-1594737625785-c1df68159a4c?auto=format&fit=crop&w=600"
+                alt="Shiva 2">
+            <img src="https://images.unsplash.com/photo-1614767636861-3c4f7457ec77?auto=format&fit=crop&w=600"
+                alt="Shiva 3">
+            <img src="https://images.unsplash.com/photo-1603539247914-5b80b7620390?auto=format&fit=crop&w=600"
+                alt="Shiva 4">
+        </div>
+    </section>
+
+    <script src="bhagwan.js"></script>
+</body>
+
+</html>
